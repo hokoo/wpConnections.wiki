@@ -1,14 +1,7 @@
-It is available as github repo, so add this as dependency into your project using composer.json.
+Add the package
 
 ```json
-{
-  "repositories": [
-    {
-      "type": "vcs",
-      "url": "https://github.com/hokoo/wpConnections.git"
-    }
-  ]
-}
+composer require hokoo/wpconnections
 ```
 
 So, you have to create client instance...
