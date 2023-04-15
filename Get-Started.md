@@ -1,6 +1,6 @@
 Add the package
 
-```json
+```php
 composer require hokoo/wpconnections
 ```
 
